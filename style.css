@@ -1,0 +1,132 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;;
+}
+
+.header{
+    background-color: hsl(219.8,45%,42.7%);
+    height: 65px;
+    position: relative;
+    width: 100vw;
+}
+
+.logo{
+    position: absolute;
+    font-size: 30px;
+    top: 15px;
+    left: 65px;
+    color: white;
+}
+
+.loginform{
+    position: absolute;
+    top: 20px;
+    right: 55px;
+}
+
+.logininp{
+    border: 2px solid rgb(148, 52, 52);
+}
+
+.loginsubmit{
+    background-color:rgb(37, 67, 138);
+}
+
+.forgetpwd{
+    position: absolute;
+    top: 40px;
+    right: 95px;
+    font-size: small;
+}
+
+.mainpage{
+    background-color: #cdd4e4;
+    height: 800px;
+    position: relative;
+    width: 100vw;
+}
+
+.Quote1{
+    color: midnightblue;
+    position: absolute;
+    top: 40px;
+    left: 65px;
+    font-style: oblique;
+    font-size: x-large;
+}
+
+.Quote2{
+    color: midnightblue;
+    position: absolute;
+    top: 65px;
+    left: 65px;
+    font-style: oblique;
+    font-size: x-large;
+}
+
+.signuphead{
+    color: midnightblue;
+    position: absolute;
+    top: 60px;
+    right: 350px;
+    font-size: xx-large;
+}
+
+.subofsignuphead{
+    color: midnightblue;
+    font-size: large;
+    font-style: italic;
+    position: absolute;
+    top: 110px;
+    right: 245px ;
+}
+
+.signupfields{
+    color: midnightblue;
+    position: absolute;
+    top: 150px ;
+    right: 170px;
+    font-size: medium;
+    text-align: left;
+    
+}
+
+.providelink{
+    position: absolute;
+    top: 280px;
+    right: 175px;
+    font-size: small;
+    
+}
+
+.signupbutton{
+    position: absolute;
+    top: 300px;
+    right: 285px;
+}
+
+.buttoncolour{
+    background-color: green;
+}
+
+.partitionline{
+    position: absolute;
+    top: 350px ;
+    right: 120px ;
+    color: midnightblue;
+}
+
+.CreatePageLink{
+    position: absolute;
+    top: 365px;
+    right: 155px;
+    
+}
+
+.img_importing{
+    position: absolute;
+    top:120px ;
+    left: 20px;
+    opacity: 0.5;
+}
